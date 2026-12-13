@@ -1,0 +1,4 @@
+/home/kali/projet/build/CMakeFiles/server.dir
+/home/kali/projet/build/CMakeFiles/client.dir
+/home/kali/projet/build/CMakeFiles/edit_cache.dir
+/home/kali/projet/build/CMakeFiles/rebuild_cache.dir

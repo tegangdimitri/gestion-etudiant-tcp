@@ -1,0 +1,24 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/server.dir/link.d"
+  "CMakeFiles/server.dir/common/net_utils.c.o"
+  "CMakeFiles/server.dir/common/net_utils.c.o.d"
+  "CMakeFiles/server.dir/core/storage.c.o"
+  "CMakeFiles/server.dir/core/storage.c.o.d"
+  "CMakeFiles/server.dir/core/student.c.o"
+  "CMakeFiles/server.dir/core/student.c.o.d"
+  "CMakeFiles/server.dir/server/client_handler.c.o"
+  "CMakeFiles/server.dir/server/client_handler.c.o.d"
+  "CMakeFiles/server.dir/server/main.c.o"
+  "CMakeFiles/server.dir/server/main.c.o.d"
+  "CMakeFiles/server.dir/server/request_handler.c.o"
+  "CMakeFiles/server.dir/server/request_handler.c.o.d"
+  "CMakeFiles/server.dir/server/server.c.o"
+  "CMakeFiles/server.dir/server/server.c.o.d"
+  "server"
+  "server.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/server.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
